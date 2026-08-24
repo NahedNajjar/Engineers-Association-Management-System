@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="694.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.SampleController">
+   <children>
+      <AnchorPane prefHeight="715.0" prefWidth="444.0" style="-fx-background-color: #4169E1;">
+         <children>
+            <ImageView fitHeight="219.0" fitWidth="253.0" layoutX="38.0" layoutY="230.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../../Downloads/436748600_2161566147542080_2947665726924020660_n.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="63.0" layoutY="426.0" prefHeight="53.0" prefWidth="228.0" text="Engineers Association System" textFill="WHITE">
+               <font>
+                  <Font name="Arial Black" size="13.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane prefHeight="715.0" prefWidth="686.0" style="-fx-background-color: #F0F8FF;" />
+      <GridPane prefHeight="690.0" prefWidth="1253.0" style="-fx-background-color: #F0F8FF;">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="251.0" minWidth="10.0" prefWidth="251.0" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="251.0" minWidth="10.0" prefWidth="251.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <TextField fx:id="Gov" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <TextField fx:id="Address" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <TextField fx:id="StartDate" prefWidth="254.0" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <TextField fx:id="proDe" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+            <TextField fx:id="EndDate" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+            <TextField fx:id="Iphase" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+            <TextField fx:id="EngId" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+            <TextField fx:id="NOP" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+            <TextField fx:id="IAmount" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="9" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" text="Governorate" GridPane.rowIndex="1" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" text="Address" GridPane.rowIndex="2" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" text="StartDate" GridPane.rowIndex="3" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" text="EndDate" GridPane.rowIndex="4" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" text="Project Description" GridPane.rowIndex="5" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" text="Implementation Phase" GridPane.rowIndex="6" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" text="EngineerID" GridPane.rowIndex="7" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" text="Number OF Implementing Participants" GridPane.rowIndex="8" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" text="Investment Amount" GridPane.rowIndex="9" />
+            <TextField fx:id="Name" style="-fx-border-color: #021759;" GridPane.columnIndex="1" />
+            <Text fill="#021759" strokeType="OUTSIDE" strokeWidth="0.0" text="Name Project" />
+            <Button mnemonicParsing="false" onAction="#addPro" style="-fx-border-color: #021759;" text="Insert" textFill="#021759" GridPane.columnIndex="1" GridPane.rowIndex="12" />
+            <TextField fx:id="T" layoutX="261.0" layoutY="557.0" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="10" />
+            <Text fill="#021759" layoutX="10.0" layoutY="575.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Transaction" GridPane.rowIndex="10" />
+            <TextField fx:id="Tdate" layoutX="261.0" layoutY="576.0" style="-fx-border-color: #021759;" GridPane.columnIndex="1" GridPane.rowIndex="11" />
+            <Text fill="#021759" layoutX="10.0" layoutY="594.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Transaction Date" GridPane.rowIndex="11" />
+         </children>
+      </GridPane>
+   </children>
+</HBox>

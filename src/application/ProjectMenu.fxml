@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #F0F8FF;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.SampleController">
+   <top>
+      <MenuBar style="-fx-background-color: #4169E1;" BorderPane.alignment="CENTER">
+        <menus>
+          <Menu mnemonicParsing="false" text="Operation">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#Switch" text="Insert" />
+                  <MenuItem mnemonicParsing="false" onAction="#SwitchToUpdate" text="Update" />
+                  <MenuItem mnemonicParsing="false" onAction="#SwitchToDelete" text="Delete" />
+                  <MenuItem mnemonicParsing="false" onAction="#Search" text="Search" />
+            </items>
+          </Menu>
+            <Menu mnemonicParsing="false" text="Project">
+              <items>
+                <MenuItem mnemonicParsing="false" onAction="#ShowScene" text="Investment projects underway" />
+                  <MenuItem mnemonicParsing="false" onAction="#Showtable2" text="investment projects completed since a certain year" />
+              </items>
+            </Menu>
+        </menus>
+      </MenuBar>
+   </top>
+   <center>
+      <ImageView fitHeight="177.0" fitWidth="260.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+         <image>
+            <Image url="@../../../../../Downloads/436748600_2161566147542080_2947665726924020660_n.png" />
+         </image>
+      </ImageView>
+   </center>
+</BorderPane>

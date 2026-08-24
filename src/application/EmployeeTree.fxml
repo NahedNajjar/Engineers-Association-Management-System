@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TreeView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane prefHeight="528.0" prefWidth="797.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.EmployeeController">
+   <columnConstraints>
+      <ColumnConstraints />
+      <ColumnConstraints prefWidth="800.0" />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints prefHeight="600.0" />
+      <RowConstraints />
+   </rowConstraints>
+   <children>
+      <AnchorPane prefHeight="603.0" prefWidth="860.0" style="-fx-background-color: #F0F8FF;" GridPane.columnIndex="1">
+         <children>
+            <MenuBar fx:id="menu" prefHeight="39.0" prefWidth="892.0" style="-fx-background-color: #4169E1;">
+              <menus>
+                <Menu mnemonicParsing="false" style="-fx-text-fill: #FFFFFF;" text="Operations">
+                  <items>
+                    <MenuItem fx:id="addEmp" mnemonicParsing="false" text="Add New Employee" />
+                    <MenuItem fx:id="updatEmp" mnemonicParsing="false" text="Update An Employee" />
+                    <MenuItem fx:id="deletEmp" mnemonicParsing="false" text="Delete an Employee" />
+                    <MenuItem fx:id="searchEmp" mnemonicParsing="false" text="Search for an Employee" />
+                  </items>
+                </Menu>
+              </menus>
+            </MenuBar>
+            <TreeView fx:id="treeView" layoutX="84.0" layoutY="90.0" prefHeight="322.0" prefWidth="369.0" style="-fx-background-color: #FFFF99; -fx-border-color: #4169E1;" />
+            <Button fx:id="btn_goBack" layoutX="790.0" layoutY="471.0" mnemonicParsing="false" text="Go Back" />
+            <Label fx:id="gender" layoutX="657.0" layoutY="109.0" text="gender" />
+            <Label fx:id="maritalStatus" layoutX="657.0" layoutY="168.0" text="maritalStatus" />
+            <Label fx:id="cityOrVillage" layoutX="657.0" layoutY="242.0" text="cityOrVillage" />
+            <Label fx:id="street" layoutX="657.0" layoutY="310.0" text="street" />
+            <Label fx:id="email" layoutX="657.0" layoutY="375.0" text="email" />
+         </children>
+      </AnchorPane>
+   </children>
+</GridPane>

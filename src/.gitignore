@@ -1,0 +1,10 @@
+db.properties
+
+bin/
+.classpath
+.project
+.settings/
+target/
+
+.DS_Store
+Thumbs.db

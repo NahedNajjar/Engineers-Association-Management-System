@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<GridPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.SignUpController">
+	<columnConstraints>
+		<ColumnConstraints prefWidth="800.0" />
+	</columnConstraints>
+	<rowConstraints>
+		<RowConstraints prefHeight="600.0" />
+	</rowConstraints>
+	<children>
+		<HBox prefHeight="406.0" prefWidth="650.0">
+			<children>
+				<AnchorPane prefHeight="406.0" prefWidth="286.0" style="-fx-background-color: #4169E1;">
+					<children>
+						<ImageView fitHeight="164.0" fitWidth="253.0" layoutX="36.0" layoutY="210.0" pickOnBounds="true" preserveRatio="true">
+							<image>
+								<Image url="@../../../../../Downloads/436748600_2161566147542080_2947665726924020660_n.png" />
+							</image>
+						</ImageView>
+						<Label alignment="CENTER" contentDisplay="CENTER" layoutX="21.0" layoutY="388.0" prefHeight="64.0" prefWidth="243.0" style="-fx-background-size: 100;" text="Engineers Association System" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+							<font>
+								<Font name="Arial Black" size="13.0" />
+							</font>
+						</Label>
+					</children>
+				</AnchorPane>
+				<AnchorPane prefHeight="600.0" prefWidth="515.0" style="-fx-background-color: #F0F8FF;">
+					<children>
+						<ImageView fitHeight="71.0" fitWidth="61.0" layoutX="230.0" layoutY="160.0" opacity="0.4" pickOnBounds="true" preserveRatio="true">
+							<image>
+								<Image url="@../../../../Downloads/vecteezy_padlock-icon-in-flat-style-clip-art_22062375.png" />
+							</image>
+						</ImageView>
+						<Label layoutX="109.0" layoutY="262.0" text="user name">
+							<font>
+								<Font name="Arial" size="12.0" />
+							</font>
+						</Label>
+						<Label layoutX="112.0" layoutY="304.0" text="password" />
+						<TextField fx:id="tf_username" layoutX="182.0" layoutY="257.0" />
+						<TextField fx:id="tf_password" layoutX="182.0" layoutY="300.0" />
+						<Button fx:id="btn_signUp" layoutX="213.0" layoutY="353.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="87.0" style="-fx-background-color: #4169E1;" text="Sign Up" textFill="WHITE">
+							<font>
+								<Font name="System Bold" size="12.0" />
+							</font>
+						</Button>
+
+						<Label layoutX="130.0" layoutY="417.0" text="you already have account ?" />
+						<Button fx:id="btn_login" layoutX="265.0" layoutY="413.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="87.0" style="-fx-background-color: transparent; -fx-cursor: hand;" text="Log In" textFill="#d90505" underline="true">
+							<font>
+								<Font name="System Bold Italic" size="9.0" />
+							</font>
+						</Button>
+					</children>
+				</AnchorPane>
+			</children>
+		</HBox>
+	</children>
+</GridPane>
